@@ -71,6 +71,12 @@ export default function LecturesPage() {
         "What a wrong functional form costs, twice over: residual confounding in the exposure coefficient that no sample size removes, and a dose-response curve that is not there; splines as basis expansions, from piecewise linear fits and a restricted quadratic spline built by hand to natural, B-, and restricted cubic splines in R; choosing the degrees of freedom by cross-validation, the discrete super learner, and the super learner, and why a fit the data chose has no standard error; and partially linear models estimated by cross-fitted residual-on-residual regression, which gets the standard error back.",
       notes: asset("/notes/week9_flexible_regression.pdf"),
     },
+    {
+      topic: "Week 10: Penalized Regression",
+      description:
+        "A penalty as information added to the data, saying that nothing extreme is going on, which matters where the data are thin and fades as they grow: half a person in every cell of a 2 × 2 table with an empty cell, which is Firth's correction, and the same fix for quasi-complete separation in a regression; ridge regression on a near copy of a column, what lambda does to the design matrix and to the coefficients, and how glmnet fits it, with alpha choosing the penalty and cross-validation choosing lambda; the lasso and the elastic net as the same call with a different alpha, and why the lasso deletes where ridge shares; and why a penalized exposure coefficient is not an effect estimate, since shrinkage is bias by construction and deleting confounders lets confounding back in.",
+      notes: asset("/notes/week10_penalized_regression.pdf"),
+    },
   ];
 
   return (
