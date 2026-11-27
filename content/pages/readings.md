@@ -74,7 +74,13 @@ TBD
 
 ## Week 10: Penalized Regression and Model Evaluation
 
-TBD
+Greenland S. Invited Commentary: Variable Selection versus Shrinkage in the Control of Multiple Confounders. *American Journal of Epidemiology* 2008;167(5):523-529 [[DOI](https://doi.org/10.1093/aje/kwm355)] — the argument of section 5 of the notes: shrink confounder coefficients if you must, do not select them, and leave the exposure coefficient alone.
+
+Mansournia MA, Geroldinger A, Greenland S, Heinze G. Separation in Logistic Regression: Causes, Consequences, and Control. *American Journal of Epidemiology* 2018;187(4):864-870 [[DOI](https://doi.org/10.1093/aje/kwx299)] — separation and Firth's correction, the material of section 2 of the notes.
+
+Clark M and Berry S. Models Demystified: A Practical Guide from Linear Regression to Deep Learning. Section 6.8, Penalized Objectives: https://m-clark.github.io/book-of-models/estimation.html#sec-estim-penalty — the ridge penalty written into the fitting criterion and handed to `optim()`.
+
+Hastie T, Qian J, Tay K. An Introduction to glmnet. Vignette for the glmnet R package: https://glmnet.stanford.edu/articles/glmnet.html — the practical companion to sections 3 and 4 of the notes: the `alpha` and `lambda` arguments, `cv.glmnet()`, `lambda.min` and `lambda.1se`, and coefficient path plots.
 
 ## Week 11: Regression for Outcome-Dependent Sampling
 

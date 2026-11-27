@@ -74,6 +74,14 @@ export default function LabsPage() {
       starter: asset("/labs/lab7_starter.zip"),
       solutions: asset("/labs/lab7_solutions.zip"),
     },
+    {
+      topic: "Lab 8: OLS Instability and Regularization",
+      description:
+        "We return to the effect of quitting smoking on weight change in the NHEFS data, this time with an adjustment set that is larger than it should be: nine confounders plus fifty simulated noise columns that are nearly copies of one another. We watch least-squares coefficients become unstable as the noise columns correlate, fit ridge, lasso, and elastic net regressions with glmnet(), read their coefficient paths, and use cross-validation to choose the penalty. We then look at what each penalty does to the exposure coefficient, and move the penalty to the nuisance models instead: a super learner with penalized candidates for the outcome and the propensity score, each cross-fitted, followed by residual-on-residual regression with a robust standard error.",
+      handout: asset("/labs/lab8.html"),
+      starter: asset("/labs/lab8_starter.zip"),
+      solutions: asset("/labs/lab8_solutions.zip"),
+    },
   ];
 
   return (
@@ -196,8 +204,8 @@ export default function LabsPage() {
           .
         </p>
         <p>
-          <strong>NHEFS attribution.</strong> The Lab 7 bundle redistributes the
-          NHEFS data (National Health and Nutrition Examination Survey Data I
+          <strong>NHEFS attribution.</strong> The Lab 7 and Lab 8 bundles
+          redistribute the NHEFS data (National Health and Nutrition Examination Survey Data I
           Epidemiologic Follow-up Study) as distributed with Hernán MA, Robins
           JM, <em>Causal Inference: What If</em> (Chapman &amp; Hall/CRC, 2020):
           public-use US government survey data, freely available for teaching
