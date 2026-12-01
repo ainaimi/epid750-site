@@ -77,6 +77,12 @@ export default function LecturesPage() {
         "A penalty as information added to the data, saying that nothing extreme is going on, which matters where the data are thin and fades as they grow: half a person in every cell of a 2 × 2 table with an empty cell, which is Firth's correction, and the same fix for quasi-complete separation in a regression; ridge regression on a near copy of a column, what lambda does to the design matrix and to the coefficients, and how glmnet fits it, with alpha choosing the penalty and cross-validation choosing lambda; the lasso and the elastic net as the same call with a different alpha, and why the lasso deletes where ridge shares; and why a penalized exposure coefficient is not an effect estimate, since shrinkage is bias by construction and deleting confounders lets confounding back in.",
       notes: asset("/notes/week10_penalized_regression.pdf"),
     },
+    {
+      topic: "Week 11: Survival Analysis: Cox and AFT Models",
+      description:
+        "Regression for the time to the event itself, on two simulated trials in which treatment moves every event time 40% later: the Cox model, with the baseline hazard as a nuisance function and the hazard ratio as its one number; what that number is when the hazards are not proportional, an interaction between the exposure and time on data split with survSplit(), and why a moving hazard ratio cannot be read as a changing effect; accelerated failure time models and the survival time ratio, with the exponential, Weibull, and generalized gamma distributions as a ladder of baseline hazards, and what a wrong baseline does to the exposure coefficient; and turning either model into survival curves, risks, and risk differences, standardized over the confounders in an observational study.",
+      notes: asset("/notes/week11_survival_models.pdf"),
+    },
   ];
 
   return (
